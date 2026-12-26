@@ -1,0 +1,27 @@
+[
+  {
+    "title": "Summer Music Festival",
+    "date": "June 15, 2025",
+    "description": "Join us for the biggest outdoor music festival of the year! Featuring top artists from around the world, food trucks, and a spectacular fireworks show. Early bird tickets are available now — don't miss out on this unforgettable weekend of live music and community vibes."
+  },
+  {
+    "title": "Tech Conference 2025",
+    "date": "September 22, 2025",
+    "description": "A full-day conference dedicated to the latest trends in technology, AI, and software development. Network with industry leaders, attend hands-on workshops, and discover innovative products from emerging startups. Breakfast and lunch will be provided for all attendees."
+  },
+  {
+    "title": "Local Farmers Market",
+    "date": "Every Saturday, 9 AM",
+    "description": "Fresh produce, homemade baked goods, artisanal cheeses, and handcrafted items from local vendors. Support your community and enjoy a morning of shopping, tasting, and family-friendly activities in the heart of downtown. Free entry for all."
+  },
+  {
+    "title": "Charity 5K Run",
+    "date": "October 12, 2025",
+    "description": "Lace up your running shoes and join us for a fun 5K run to raise funds for children's education. All proceeds go directly to local schools. Participants receive a commemorative t-shirt and medal. Walkers and families are welcome — it's a great way to stay active and give back."
+  },
+  {
+    "title": "Art Exhibition: Modern Perspectives",
+    "date": "November 3, 2025",
+    "description": "Explore a curated collection of contemporary artworks from emerging local artists. The exhibition features paintings, sculptures, and digital installations that challenge traditional perspectives. A wine reception will follow the opening night on November 3rd."
+  }
+]
