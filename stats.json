@@ -1,0 +1,12 @@
+[
+  { "amount": 1240.50, "date": "2025-06-10", "type": "marketplace", "direction": "expense" },
+  { "amount": 320.00, "date": "2025-06-12", "type": "banks", "direction": "income" },
+  { "amount": 78.20, "date": "2025-06-14", "type": "cash", "direction": "expense" },
+  { "amount": 560.00, "date": "2025-06-05", "type": "other", "direction": "income" },
+  { "amount": 210.40, "date": "2025-06-18", "type": "marketplace", "direction": "expense" },
+  { "amount": 1500.00, "date": "2025-06-02", "type": "banks", "direction": "income" },
+  { "amount": 45.00, "date": "2025-06-21", "type": "cash", "direction": "expense" },
+  { "amount": 800.00, "date": "2025-06-28", "type": "marketplace", "direction": "income" },
+  { "amount": 95.30, "date": "2025-06-08", "type": "other", "direction": "expense" },
+  { "amount": 430.00, "date": "2025-06-30", "type": "banks", "direction": "expense" }
+]
